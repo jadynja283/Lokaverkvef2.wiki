@@ -4,5 +4,5 @@ Jadyn Margrét Jackson
 þegar þú signar up þá getur engin notað sama notendanafn eða lykilorð og þú getur ekki fært þig um síður með link efst. þú skráir þig inn þá geturu gert todo listannn þinn þú getur einnig eytt úr honum og bætt við og svo geturu skráð þig út.
 ég kláraði allt en ég myndi gera síðunna fallegri.
 
-Link á myndbandið: https://youtu.be/1nH0exDcJPQ
-Link á verkefnið: https://jadyn-vef2lokaverk.herokuapp.com/
+### Link á myndbandið: https://youtu.be/1nH0exDcJPQ
+### Link á verkefnið: https://jadyn-vef2lokaverk.herokuapp.com/
